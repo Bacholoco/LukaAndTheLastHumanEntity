@@ -28,7 +28,7 @@ for yes
 
 {% for item in site.data.player\_data\["revived\_because"] %}
 
-\* {{ item.because }}
+\* {{ item.revived\_because }}
 
 {% endfor %}
 
