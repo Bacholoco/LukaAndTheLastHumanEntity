@@ -1,19 +1,21 @@
 {
 
+"amount_of_humans_shot": 0,
 
+"beat_jacky_at_his_game": 0.0,
 
-"his_game": 0.0,
+"humanity_should_be_revived": 6,
 
-"should_be": 2,
+"humanity_should_remain_extinct": 4.0,
 
-"because": [
+"remain_extinct_because": [
 
 
 {
 
 
 
-"because": "new test"
+"remain_extinct_because": "cause we are as a whole stupid"
 
 
 },
@@ -23,7 +25,91 @@
 
 
 
-"because": "just a feeling"
+"remain_extinct_because": "vibes"
+
+
+},
+
+
+{
+
+
+
+"remain_extinct_because": "If everybody's gone already why bother"
+
+
+},
+
+
+{
+
+
+
+"remain_extinct_because": "natural order"
+
+
+}
+
+],
+
+"revived_because": [
+
+
+{
+
+
+
+"revived_because": "feelings"
+
+
+},
+
+
+{
+
+
+
+"revived_because": "I would be a great leader and the valley is a prime spot for such a surpreme civilization!!"
+
+
+},
+
+
+{
+
+
+
+"revived_because": "I am a human and i want to live. When I decide for my entire species, I will choose what I think is right for me. "
+
+
+},
+
+
+{
+
+
+
+"revived_because": "Because we need human interaction in order to strive better"
+
+
+},
+
+
+{
+
+
+
+"revived_because": "Weil ich es als Mensch spiele und es trd schön ist zu leben."
+
+
+},
+
+
+{
+
+
+
+"revived_because": "just a feeling"
 
 
 }
