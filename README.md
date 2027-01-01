@@ -1,32 +1,13 @@
-\---
+---
+---
 
-\---
+# Latest Results
 
+* **His game:** {{ site.data.player_data.his_game }}
+* **Should be:** {{ site.data.player_data.should_be }}
 
+## Reasons for yes
 
-\# Latest Results
-
-
-
-\* should be: {{ site.data.player\_data.should\_be }}
-
-
-
-
-
-
-
-\## Reasons
-
-
-
-for yes
-
-{% for item in site.data.player\_data\["because"] %}
-
-\* {{ item.because }}
-
+{% for item in site.data.player_data.because %}
+* {{ item.because }}
 {% endfor %}
-
-
-
