@@ -4,13 +4,11 @@ A page that may display some information that is gathered from the game Luka and
 
 
 
-\# Latest Player Stats
+Latest Results
 
 
 
-\* \*\*Player:\*\* {{ site.data.player\_data.player }}
+Humanity should be revived: {{site.data.player\_data.humanity\_should\_be\_revived}}
 
-\* \*\*Score:\*\* {{ site.data.player\_data.score }}
 
-\* \*\*Message:\*\* {{ site.data.player\_data.message }}
 

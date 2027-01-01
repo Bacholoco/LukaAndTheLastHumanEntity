@@ -4,10 +4,6 @@
 
 "Beated Jacky at his game:": 0,
 
-"Humanity should be revived": 0,
-
-"Humanity should be revived:": 0,
-
 "Humanity should remain extinct": 0,
 
 "Remain extinct because:": [],
@@ -19,10 +15,12 @@
 
 
 
-"because": "test"
+"because": "just a feeling"
 
 
 }
 
-]
+],
+
+"humanity_should_be_revived": 1
 }
