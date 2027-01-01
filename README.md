@@ -15,7 +15,7 @@ A page that may display some information that is gathered from the game Luka and
 
 
 * Humanity should be revived: {{ site.data.player\_data.humanity\_should\_be\_revived }}
-* Humanity should remain extinct: {{ site.data.player\_data.Humanity should remain extinct }}
+* Humanity should remain extinct: {{ site.data.player\_data.humanity\_should\_remain\_extinct }}
 * 
 
 
@@ -26,7 +26,7 @@ A page that may display some information that is gathered from the game Luka and
 
 for yes
 
-{% for item in site.data.player\_data\["because\_yes"] %}
+{% for item in site.data.player\_data\["revived\_because"] %}
 
 \* {{ item.because }}
 

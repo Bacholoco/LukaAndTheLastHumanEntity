@@ -1,26 +1,26 @@
 {
 
-"Amount of humans shot:": 0,
+"amount_of_humans_shot": 0,
 
-"Beated Jacky at his game:": 0,
+"beat_jacky_at_his_game": 0,
 
-"Humanity should remain extinct": 0,
+"humanity_should_be_revived": 1,
 
-"Remain extinct because:": [],
+"humanity_should_remain_extinct": 0,
 
-"Revived because:": [
+"remain_extinct_because": [],
+
+"revived_because": [
 
 
 {
 
 
 
-"because": "just a feeling"
+"revived_because": "just a feeling"
 
 
 }
 
-],
-
-"humanity_should_be_revived": 1
+]
 }
