@@ -1,23 +1,19 @@
 {
 
-"amount_of_humans_shot": 0,
 
-"beat_jacky_at_his_game": 0.0,
+
+"his_game": 0.0,
 
 "should_be": 2,
 
-"humanity_should_remain_extinct": 0.0,
-
-"remain_extinct_because": [],
-
-"revived_because": [
+"because": [
 
 
 {
 
 
 
-"revived_because": "new test"
+"because": "new test"
 
 
 },
@@ -27,7 +23,7 @@
 
 
 
-"revived_because": "just a feeling"
+"because": "just a feeling"
 
 
 }
