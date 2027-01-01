@@ -4,11 +4,43 @@ A page that may display some information that is gathered from the game Luka and
 
 
 
-Latest Results
+\---
+
+\---
 
 
 
-Humanity should be revived: {{site.data.player\_data.humanity\_should\_be\_revived}}
+\# Latest Results
+
+
+
+* Humanity should be revived: {{ site.data.player\_data.humanity\_should\_be\_revived }}
+* Humanity should remain extinct: {{ site.data.player\_data.Humanity should remain extinct }}
+* 
+
+
+
+\## Reasons
+
+
+
+for yes
+
+{% for item in site.data.player\_data\["because\_yes"] %}
+
+\* {{ item.because }}
+
+{% endfor %}
+
+
+
+for no
+
+{% for item in site.data.player\_data\["because\_no"] %}
+
+\* {{ item.because }}
+
+{% endfor %}
 
 
 
